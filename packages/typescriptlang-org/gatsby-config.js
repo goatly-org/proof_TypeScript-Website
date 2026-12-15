@@ -27,6 +27,8 @@ module.exports = {
   flags: {
     DEV_SSR: false,
   },
+  // goatly: webpack's NodePolyfillPlugin provided `global` in the browser
+  vite: { define: { global: "globalThis" } },
   // Creates TS types for queries during `gatsby develop`
   graphqlTypegen: {
     typesOutputPath: "src/__generated__/gatsby-types.d.ts",

@@ -2,7 +2,7 @@ const path = require(`path`)
 const fs = require(`fs`)
 const { green } = require("chalk")
 
-import { read as readMarkdownFile } from "gray-matter"
+const { read: readMarkdownFile } = require("gray-matter")
 import { NodePluginArgs, CreatePagesArgs } from "gatsby"
 import { addPathToSite } from "../pathsOnSiteTracker"
 import { isMultiLingual } from "./languageFilter"

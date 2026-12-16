@@ -257,7 +257,7 @@ importers:
         version: 5.3.0
       '@vscode/monaco-lsp-client':
         specifier: github:microsoft/monaco-editor#13f0c872dcf352815cc28d92dfff496c9839ea5c&path:/monaco-lsp-client
-        version: https://codeload.github.com/microsoft/monaco-editor/tar.gz/13f0c872dcf352815cc28d92dfff496c9839ea5c#path:/monaco-lsp-client(patch_hash=2adc8bf0b3596826d330832fc1ca5385179508eab8541c404f94c460b01115a0)(ws@8.23.0)
+        version: git+https://git@github.com:microsoft/monaco-editor.git#13f0c872dcf352815cc28d92dfff496c9839ea5c&path:/monaco-lsp-client(patch_hash=2adc8bf0b3596826d330832fc1ca5385179508eab8541c404f94c460b01115a0)(ws@8.23.0)
       coi-serviceworker:
         specifier: ^0.1.7
         version: 0.1.7(patch_hash=714b4adc6ff6ecd02825ea3646eae7d2f84ef6ea33d2023e8e03d1d236243e2f)
@@ -474,14 +474,14 @@ importers:
         specifier: workspace:*
         version: link:../typescript-vfs
       gatsby:
-        specifier: npm:goatly@0.4.0
-        version: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+        specifier: npm:goatly@0.5.0
+        version: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-link:
         specifier: 5.16.0
         version: 5.16.0(@gatsbyjs/reach-router@2.0.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       gatsby-plugin-catch-links:
         specifier: ^5.16.0
-        version: 5.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 5.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       gatsby-plugin-client-side-redirect:
         specifier: ^1.1.0
         version: 1.1.0
@@ -490,43 +490,43 @@ importers:
         version: 1.0.1
       gatsby-plugin-manifest:
         specifier: ^5.16.0
-        version: 5.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
+        version: 5.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
       gatsby-plugin-react-helmet:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-helmet@6.1.0(react@18.3.1))
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-helmet@6.1.0(react@18.3.1))
       gatsby-plugin-sass:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(sass@1.108.2)(webpack@5.112.2(esbuild@0.28.2))
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(sass@1.108.2)(webpack@5.112.2(esbuild@0.28.2))
       gatsby-plugin-sharp:
         specifier: ^5.16.0
-        version: 5.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
+        version: 5.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
       gatsby-plugin-sitemap:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       gatsby-remark-autolink-headers:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       gatsby-remark-copy-linked-files:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       gatsby-remark-images:
         specifier: ^7.16.0
-        version: 7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0))(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0))(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       gatsby-remark-responsive-iframe:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       gatsby-remark-shiki-twoslash:
         specifier: ^3.0.38
         version: 3.0.38(patch_hash=5584d3c994349e1a6796ab8e22811fc912fad257e9ad818930836c458ab23640)
       gatsby-remark-smartypants:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       gatsby-source-filesystem:
         specifier: ^5.16.0
-        version: 5.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 5.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       gatsby-transformer-remark:
         specifier: ^6.16.0
-        version: 6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       github-slugger:
         specifier: ^1.5.0
         version: 1.5.0
@@ -584,7 +584,7 @@ importers:
         version: 0.8.15
       gatsby-plugin-typescript:
         specifier: ^5.16.0
-        version: 5.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+        version: 5.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
       jest:
         specifier: ^30.5.2
         version: 30.5.2(@types/node@24.19.2)(babel-plugin-macros@3.1.0)(ts-node@10.9.2(@types/node@24.19.2)(typescript@6.0.3))
@@ -2795,8 +2795,8 @@ packages:
   '@vscode/l10n@0.0.18':
     resolution: {integrity: sha512-KYSIHVmslkaCDyw013pphY+d7x1qV8IZupYfeIfzNA+nsaWHbn5uPuQRvdRFsa9zFzGeudPuoGoZ1Op4jrJXIQ==}
 
-  '@vscode/monaco-lsp-client@https://codeload.github.com/microsoft/monaco-editor/tar.gz/13f0c872dcf352815cc28d92dfff496c9839ea5c#path:/monaco-lsp-client':
-    resolution: {path: /monaco-lsp-client, tarball: https://codeload.github.com/microsoft/monaco-editor/tar.gz/13f0c872dcf352815cc28d92dfff496c9839ea5c}
+  '@vscode/monaco-lsp-client@git+https://git@github.com:microsoft/monaco-editor.git#13f0c872dcf352815cc28d92dfff496c9839ea5c&path:/monaco-lsp-client':
+    resolution: {commit: 13f0c872dcf352815cc28d92dfff496c9839ea5c, path: /monaco-lsp-client, repo: git@github.com:microsoft/monaco-editor.git, type: git}
     version: 0.1.0
 
   '@webassemblyjs/ast@1.14.1':
@@ -4209,8 +4209,8 @@ packages:
   globrex@0.1.2:
     resolution: {integrity: sha512-uHJgbwAMwNFf5mLst7IWLNg14x1CkeqglJb/K3doi4dw6q2IvAAmM/Y81kevy83wP+Sst+nutFTYOGg3d1lsxg==}
 
-  goatly@0.4.0:
-    resolution: {integrity: sha512-bQVVPgFtzcCCUYd4WGBtng67WmVSkLgErMCa0V2cFIC/DLBMeP+eIYu/SFeVeDt7G6J4CTj6VT6FNiC0P1UL9Q==}
+  goatly@0.5.0:
+    resolution: {integrity: sha512-vE9TQslHaz5E4WO6LcqJU4W8mrl2Zhl9fkPY5hCF/29AMnXB3y0d5DcXQWTLf5zSe0P+Gjv+nTKt9wJF9WlDWQ==}
     engines: {node: ^22.22.3 || ^24.11.1 || >=25.1.0}
     hasBin: true
     peerDependencies:
@@ -4234,11 +4234,6 @@ packages:
 
   graceful-fs@4.2.12:
     resolution: {integrity: sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==}
-
-  graphql-compose@9.3.0:
-    resolution: {integrity: sha512-ujUDV32r3nNOzaFnq3kjZrAD+YTU4PhTdfX9nu8M84xFdVrGHdxMmRE8LQbg4jIQkBdc1gmKFxSdHJn1f8nmqQ==}
-    peerDependencies:
-      graphql: ^14.2.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
 
   graphql-compose@9.3.1:
     resolution: {integrity: sha512-Zkf2XbYBFqBAG6NqmsEjKb55LQpU52nwERsCAgOGMKhlw1OgB1nHRJBwWxTjoI9bZsFnQTtgF90GYpe1oXunJw==}
@@ -9459,7 +9454,7 @@ snapshots:
 
   '@vscode/l10n@0.0.18': {}
 
-  '@vscode/monaco-lsp-client@https://codeload.github.com/microsoft/monaco-editor/tar.gz/13f0c872dcf352815cc28d92dfff496c9839ea5c#path:/monaco-lsp-client(patch_hash=2adc8bf0b3596826d330832fc1ca5385179508eab8541c404f94c460b01115a0)(ws@8.23.0)':
+  '@vscode/monaco-lsp-client@git+https://git@github.com:microsoft/monaco-editor.git#13f0c872dcf352815cc28d92dfff496c9839ea5c&path:/monaco-lsp-client(patch_hash=2adc8bf0b3596826d330832fc1ca5385179508eab8541c404f94c460b01115a0)(ws@8.23.0)':
     dependencies:
       '@hediet/json-rpc': 0.5.0
       '@hediet/json-rpc-browser': 0.5.1
@@ -9772,12 +9767,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  babel-plugin-remove-graphql-queries@5.16.0(@babel/core@7.29.13)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  babel-plugin-remove-graphql-queries@5.16.0(@babel/core@7.29.13)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/core': 7.29.13
       '@babel/runtime': 7.29.14
       '@babel/types': 7.29.14
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-core-utils: 4.16.0(patch_hash=cc41b502b75a49084b994f7ae3bba4eef7998dcba69eb260d79ed202d33656c0)
     transitivePeerDependencies:
       - supports-color
@@ -10251,7 +10246,7 @@ snapshots:
   css-tree@3.2.1:
     dependencies:
       mdn-data: 2.27.1
-      source-map-js: 1.2.2
+      source-map-js: 1.3.0
 
   css-what@6.2.2: {}
 
@@ -10893,11 +10888,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-plugin-catch-links@5.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-plugin-catch-links@5.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/runtime': 7.29.14
       escape-string-regexp: 1.0.5
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
 
   gatsby-plugin-client-side-redirect@1.1.0:
     dependencies:
@@ -10910,12 +10905,12 @@ snapshots:
       ptz-i18n: 1.0.0
       ramda: 0.24.1
 
-  gatsby-plugin-manifest@5.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0):
+  gatsby-plugin-manifest@5.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0):
     dependencies:
       '@babel/runtime': 7.29.14
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-core-utils: 4.16.0(patch_hash=cc41b502b75a49084b994f7ae3bba4eef7998dcba69eb260d79ed202d33656c0)
-      gatsby-plugin-utils: 4.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
+      gatsby-plugin-utils: 4.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
       semver: 7.8.6
       sharp: 0.35.5(@types/node@24.19.2)
     transitivePeerDependencies:
@@ -10923,16 +10918,16 @@ snapshots:
       - graphql
       - supports-color
 
-  gatsby-plugin-react-helmet@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-helmet@6.1.0(react@18.3.1)):
+  gatsby-plugin-react-helmet@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-helmet@6.1.0(react@18.3.1)):
     dependencies:
       '@babel/runtime': 7.29.14
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       react-helmet: 6.1.0(react@18.3.1)
 
-  gatsby-plugin-sass@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(sass@1.108.2)(webpack@5.112.2(esbuild@0.28.2)):
+  gatsby-plugin-sass@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(sass@1.108.2)(webpack@5.112.2(esbuild@0.28.2)):
     dependencies:
       '@babel/runtime': 7.29.14
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       resolve-url-loader: 3.1.5
       sass: 1.108.2
       sass-loader: 10.5.2(sass@1.108.2)(webpack@5.112.2(esbuild@0.28.2))
@@ -10941,7 +10936,7 @@ snapshots:
       - node-sass
       - webpack
 
-  gatsby-plugin-sharp@5.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0):
+  gatsby-plugin-sharp@5.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0):
     dependencies:
       '@babel/runtime': 7.29.14
       async: 3.2.6
@@ -10949,9 +10944,9 @@ snapshots:
       debug: 4.4.3
       filenamify: 4.3.0
       fs-extra: 11.4.1
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-core-utils: 4.16.0(patch_hash=cc41b502b75a49084b994f7ae3bba4eef7998dcba69eb260d79ed202d33656c0)
-      gatsby-plugin-utils: 4.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
+      gatsby-plugin-utils: 4.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
       lodash: 4.18.1
       probe-image-size: 7.5.0
       semver: 7.8.6
@@ -10961,17 +10956,17 @@ snapshots:
       - graphql
       - supports-color
 
-  gatsby-plugin-sitemap@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  gatsby-plugin-sitemap@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@babel/runtime': 7.29.14
       common-tags: 1.8.2
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       minimatch: 3.1.5
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       sitemap: 7.1.3
 
-  gatsby-plugin-typescript@5.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-plugin-typescript@5.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/core': 7.29.13
       '@babel/plugin-proposal-nullish-coalescing-operator': 7.18.6(@babel/core@7.29.13)
@@ -10979,21 +10974,21 @@ snapshots:
       '@babel/plugin-proposal-optional-chaining': 7.21.0(@babel/core@7.29.13)
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.13)
       '@babel/runtime': 7.29.14
-      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.13)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      babel-plugin-remove-graphql-queries: 5.16.0(@babel/core@7.29.13)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-plugin-utils@4.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0):
+  gatsby-plugin-utils@4.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0):
     dependencies:
       '@babel/runtime': 7.29.14
       fastq: 1.20.3
       fs-extra: 11.4.1
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-core-utils: 4.16.0(patch_hash=cc41b502b75a49084b994f7ae3bba4eef7998dcba69eb260d79ed202d33656c0)
       gatsby-sharp: 1.16.0(@types/node@24.19.2)
       graphql: 16.15.0
-      graphql-compose: 9.3.0(graphql@16.15.0)
+      graphql-compose: 9.3.1(graphql@16.15.0)
       import-from: 4.0.0
       joi: 17.13.9
       mime: 3.0.0
@@ -11001,10 +10996,10 @@ snapshots:
       - '@types/node'
       - supports-color
 
-  gatsby-remark-autolink-headers@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
+  gatsby-remark-autolink-headers@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1):
     dependencies:
       '@babel/runtime': 7.29.14
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       github-slugger: 1.5.0
       lodash: 4.18.1
       mdast-util-to-string: 2.0.0
@@ -11012,12 +11007,12 @@ snapshots:
       react-dom: 18.3.1(react@18.3.1)
       unist-util-visit: 2.0.3
 
-  gatsby-remark-copy-linked-files@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-remark-copy-linked-files@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/runtime': 7.29.14
       cheerio: 1.0.0-rc.12
       fs-extra: 11.4.1
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       is-relative-url: 3.0.0
       lodash: 4.18.1
       path-is-inside: 1.0.2
@@ -11026,14 +11021,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-remark-images@7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0))(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-remark-images@7.16.0(gatsby-plugin-sharp@5.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0))(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/runtime': 7.29.14
       chalk: 4.1.2
       cheerio: 1.0.0-rc.12
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-core-utils: 4.16.0(patch_hash=cc41b502b75a49084b994f7ae3bba4eef7998dcba69eb260d79ed202d33656c0)
-      gatsby-plugin-sharp: 5.16.0(@types/node@24.19.2)(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
+      gatsby-plugin-sharp: 5.16.0(@types/node@24.19.2)(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))(graphql@16.15.0)
       is-relative-url: 3.0.0
       lodash: 4.18.1
       mdast-util-definitions: 4.0.0
@@ -11043,12 +11038,12 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-remark-responsive-iframe@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-remark-responsive-iframe@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/runtime': 7.29.14
       cheerio: 1.0.0-rc.12
       common-tags: 1.8.2
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       lodash: 4.18.1
       unist-util-visit: 2.0.3
 
@@ -11058,10 +11053,10 @@ snapshots:
       typescript: 6.0.3
       unist-util-visit: 2.0.3
 
-  gatsby-remark-smartypants@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-remark-smartypants@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/runtime': 7.29.14
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       retext: 7.0.1
       retext-smartypants: 4.0.0
       unist-util-visit: 2.0.3
@@ -11072,13 +11067,13 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  gatsby-source-filesystem@5.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-source-filesystem@5.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/runtime': 7.29.14
       chokidar: 3.6.0
       file-type: 21.3.4
       fs-extra: 11.4.1
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-core-utils: 4.16.0(patch_hash=cc41b502b75a49084b994f7ae3bba4eef7998dcba69eb260d79ed202d33656c0)
       mime: 3.0.0
       pretty-bytes: 5.6.0
@@ -11087,10 +11082,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  gatsby-transformer-remark@6.16.0(goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
+  gatsby-transformer-remark@6.16.0(goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)):
     dependencies:
       '@babel/runtime': 7.29.14
-      gatsby: goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
+      gatsby: goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1)
       gatsby-core-utils: 4.16.0(patch_hash=cc41b502b75a49084b994f7ae3bba4eef7998dcba69eb260d79ed202d33656c0)
       gray-matter: 4.0.3
       hast-util-raw: 6.1.0
@@ -11214,7 +11209,7 @@ snapshots:
 
   globrex@0.1.2: {}
 
-  goatly@0.4.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1):
+  goatly@0.5.0(@types/node@24.19.2)(esbuild@0.28.2)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1):
     dependencies:
       '@sindresorhus/slugify': 4.0.1
       '@vitejs/plugin-react': 6.3.1(vite@8.4.4(@types/node@24.19.2)(esbuild@0.28.2)(sass@1.108.2)(terser@5.51.2)(yaml@2.9.1))
@@ -11265,11 +11260,6 @@ snapshots:
       responselike: 2.0.1
 
   graceful-fs@4.2.12: {}
-
-  graphql-compose@9.3.0(graphql@16.15.0):
-    dependencies:
-      graphql: 16.15.0
-      graphql-type-json: 0.3.2(graphql@16.15.0)
 
   graphql-compose@9.3.1(graphql@16.15.0):
     dependencies:
@@ -13779,7 +13769,7 @@ snapshots:
       is-plain-object: 5.1.0
       launder: 1.7.2
       parse-srcset: 1.0.2
-      postcss: 8.5.32
+      postcss: 8.5.35
 
   sass-loader@10.5.2(sass@1.108.2)(webpack@5.112.2(esbuild@0.28.2)):
     dependencies:
